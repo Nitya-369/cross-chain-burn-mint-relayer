@@ -1,0 +1,10 @@
+# Dependencies
+node_modules/
+
+# Environment Variables
+.env
+
+# State and Local Files
+processed_nonces.json
+
+
